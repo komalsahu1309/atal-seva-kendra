@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>अटल सेवा केन्द्र करहीभदर</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body style="font-family: Arial; text-align:center;">
+
+<h1>अटल सेवा केन्द्र करहीभदर</h1>
+
+<p>जनता इलेक्ट्रॉनिक के बाजू में</p>
+
+<h2>हमारी सेवाएँ</h2>
+
+<p>✔ नया PAN कार्ड</p>
+<p>✔ PAN सुधार</p>
+<p>✔ आय / जाति / निवास</p>
+<p>✔ टिकट बुकिंग</p>
+
+<a href="https://wa.me/919406055046">
+<button>WhatsApp करें</button>
+</a>
+
+</body>
+</html>
